@@ -1,0 +1,6 @@
+{
+  "name": "lotteryComparison",
+  "description": "Independent Canadian lottery odds comparison — compare LOTTO MAX, LOTTO 6/49, Daily Grand, instant scratch tickets, and 10 historical statistical analysis tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
